@@ -1,0 +1,804 @@
+{
+	"class_default": {
+		"time": "14:00",
+		"duration": "80"
+	},
+	"events": [
+		{
+			"date": "2027-01-05",
+			"type": "class",
+			"title": "History & Course Overview",
+			"readings": [
+				{
+					"authors": ["Susanne Bødker"],
+					"title": "When Second Wave HCI Meets Third Wave Challenges",
+					"venue": "NordiCHI",
+					"date": "2006",
+					"link": "https://dl.acm.org/doi/abs/10.1145/1182475.1182476",
+					"optional": true
+				},
+				{
+					"authors": ["Susanne Bødker"],
+					"title": "Third-wave HCI, 10 Tears Later--Participation and Sharing",
+					"venue": "Interactions",
+					"volume": 22,
+					"issue": 5,
+					"date": "2015",
+					"link": "https://dl.acm.org/doi/10.1145/2804405",
+					"optional": true
+				},
+				{
+					"authors": ["Steve Harrison", "Deborah Tatar", "Phoebe Sengers"],
+					"title": "The Three Paradigms of HCI",
+					"venue": "alt.CHI",
+					"date": "2007",
+					"link": "https://people.cs.vt.edu/srh/Downloads/HCIJournalTheThreeParadigmsofHCI.pdf",
+					"optional": true
+				}
+			],
+			"slides": "slides/c1-introduction.pdf"
+		},
+		{
+			"date": "2027-01-07",
+			"type": "class",
+			"leaders": ["Daniel"],
+			"title": "Research Contribution Types",
+			"readings": [
+				{
+					"authors": ["Jacob O. Wobbrock", "Julie A. Kientz"],
+					"title": "Research Contributions in Human-Computer Interaction",
+					"venue": "Interactions",
+					"volume": 23,
+					"issue": 3,
+					"date": "2016",
+					"link": "https://dl.acm.org/doi/10.1145/2907069"
+				},
+				{
+					"authors": ["CHI 2024"],
+					"title": "Contributions to CHI",
+					"link": "https://chi2025.acm.org/submission-guides/contributions-to-chi/",
+					"date": "2024",
+					"optional": true
+				}
+			],
+			"slides": "slides/c2-research_contributions.pdf"
+		},
+		{
+			"date": "2027-01-08",
+			"type": "due",
+			"title": "Discussion Leading Preferences",
+			"link": "https://forms.gle/f9EpfY7fBjPmdjbH6"
+		},
+		{
+			"date": "2027-01-12",
+			"type": "class",
+			"title": "Anatomy of an HCI Paper",
+			"leaders": ["Daniel"],
+			"readings": [
+				{
+					"authors": ["Jacob O. Wobbrock"],
+					"title": "Catchy Titles are Good: But Avoid Being Cute",
+					"venue": "White Paper",
+					"date": "2015",
+					"link": "https://faculty.washington.edu/wobbrock/pubs/Wobbrock-2015.pdf"
+				},
+				{
+					"authors": ["Berkeley Student Learning Center"],
+					"title": "Reverse Outlining Worksheet",
+					"date": "2008",
+					"link": "https://slc.berkeley.edu/writing-worksheets-and-other-writing-resources/reverse-outlining-worksheet"
+				},
+				{
+					"authors": ["Berkeley Student Learning Center"],
+					"title": "So You've Finished a First Draft: Reverse Outlining",
+					"date": "2008",
+					"link": "https://slc.berkeley.edu/writing-worksheets-and-other-writing-resources/so-youve-finished-first-draft-reverse-outlining"
+				},
+				{
+					"authors": ["Berkeley Student Learning Center"],
+					"title": "Your Paper is a Toolbox: The Art of the Backwards Outline",
+					"date": "2008",
+					"link": "https://slc.berkeley.edu/writing-worksheets-and-other-writing-resources/your-paper-toolbox-art-backwards-outline",
+					"optional": true
+				}
+			],
+			"slides": "slides/c3-anatomy.pdf"
+		},
+		{
+			"date": "2027-01-14",
+			"type": "class",
+			"title": "HCI Research Process",
+			"leaders": ["Daniel"],
+			"readings": [
+				{
+					"authors": ["CHI 2025 Papers Chairs"],
+					"title": "CHI 2025 — Papers Track, post-review report (Round 1)",
+					"date": "2025",
+					"link": "https://chi2025.acm.org/chi-2025-papers-track-post-review-report-round-1/"
+				},
+				{
+					"authors": ["Himanshu Verma"],
+					"title": "CHI 2025 – Papers track, post-PC outcomes report",
+					"date": "2025",
+					"link": "https://chi2025.acm.org/chi-2025-papers-track-post-pc-outcomes-report/"
+				},
+				{
+					"authors": ["CHI 2026 Technical Chairs", "CHI 2026 Papers Chairs"],
+					"title": "Revised CHI 2026 Papers Desk Reject Process",
+					"date": "2025",
+					"link": "https://chi2026.acm.org/2025/08/08/revised-chi-2026-papers-desk-reject-process/"
+				}
+			],
+			"slides": "slides/c4-process.pdf"
+		},
+		{
+			"date": "2027-01-19",
+			"type": "class",
+			"title": "Overview of Health",
+			"leaders": ["Yuna Lee", "Hayoung Woo"],
+			"venues": [
+				{
+					"name": "CHI Subcommittee",
+					"link": "https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/#health"
+				},
+				{
+					"name": "JAMIA",
+					"link": "https://academic.oup.com/jamia/pages/General_Instructions",
+					"notes": "Read 'About the Journal'"
+				},
+				{
+					"name": "AMIA",
+					"link": "https://amia.org/education-events/amplify-informatics-conference/summit-proposals",
+					"notes": "Read 'Programmatic Themes'"
+				}
+			],
+			"readings": [
+				{
+					"authors": ["Predrag Klasnja", "Sunny Consolvo", "Wanda Pratt"],
+					"title": "How to Evaluate Technologies for Health Behavior Change in HCI Research",
+					"venue": "CHI",
+					"date": "2011",
+					"link": "https://dl.acm.org/doi/abs/10.1145/1978942.1979396"
+				},
+				{
+					"authors": ["Geraldine Fitzpatrick", "Gunnar Ellingsen"],
+					"title": "A Review of 25 dates of CSCW Research in Healthcare: Contributions, Challenges, and Future Agendas",
+					"venue": "Computer Supported Cooperative Work (CSCW)",
+					"volume": 22,
+					"date": "2013",
+					"link": "https://link.springer.com/article/10.1007/s10606-012-9168-0"
+				},
+				{
+					"authors": ["Pedro Sanches", "Axel Janson", "Pavel Karpashevich", "Camille Nadal", "Chengcheng Qu", "Claudia Daudén Roquet", "Muhammad Umair", "Charles Windlin", "Gavin Doherty", "Kristina Höök", "Corina Sas"],
+					"title": "HCI and Affective Health: Taking Stock of a Decade of Studies and Charting Future Research Directions",
+					"venue": "CHI",
+					"date": "2019",
+					"link": "https://dl.acm.org/doi/abs/10.1145/3290605.3300475",
+					"optional": true
+				}
+			],
+			"slides": "slides/c5and6-health.pdf"
+		},
+		{
+			"date": "2027-01-21",
+			"type": "class",
+			"title": "Discussion of Health",
+			"leaders": ["Yuna Lee", "Hayoung Woo"],
+			"readings": [
+				{
+					"authors": ["Daye Kang", "Jingjin Li", "Gilly Leshed", "Jeffrey M. Rzeszotarski", "Xi Lu"],
+					"title": "Towards Hormone Health: An Autoethnography of Long-Term Holistic Tracking to Manage PCOS",
+					"venue": "CHI",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3706598.3713619"
+				},
+				{
+					"authors": ["Paul Calle", "Ruosi Shao", "Yunlong Liu", "Emily T. Hébert", "Darla E. Kendzor", "Jordan Neil", "Michael Businelle", "Chongle Pan"],
+					"title": "Towards AI-Driven Healthcare: Systematic Optimization, Linguistic Analysis, and Clinicians’ Evaluation of Large Language Models for Smoking Cessation Interventions",
+					"venue": "CHI",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3613904.3641965"
+				}
+			],
+			"slides": "slides/c5and6-health.pdf"
+		},
+		{
+			"date": "2027-01-26",
+			"type": "assignments",
+			"title": "Reverse Outline",
+			"anchor": "reverseoutline",
+			"link": "https://canvas.eee.uci.edu/courses/69569/assignments/1511073"
+		},
+		{
+			"date": "2027-01-26",
+			"type": "class",
+			"title": "Overview of Design",
+			"leaders": ["Jon Kolko", "Jon Daniel Norombaba"],
+			"venues": [
+				{
+					"name": "CHI Subcommittee",
+					"link": "https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/#design"
+				},
+				{
+					"name": "DIS",
+					"link": "https://dis.acm.org/2026/papers/"
+				},
+				{
+					"name": "DRS",
+					"link": "https://drs2026.thedrs.org/conference/paper-submissions"
+				}
+			],
+			"readings": [
+				{
+					"authors": ["John Zimmerman", "Jodi Forlizzi", "Shelley Evenson"],
+					"title": "Research through Design as a Method for Interaction Design Research in HCI",
+					"venue": "CHI",
+					"date": "2007",
+					"link": "https://dl.acm.org/doi/abs/10.1145/1240624.1240704"
+				},
+				{
+					"authors": ["Richard Buchanan"],
+					"title": "Wicked Problems in Design Thinking",
+					"venue": "Design Issues",
+					"volume": 8,
+					"issue": 2,
+					"date": "1992",
+					"link": "https://www.jstor.org/stable/1511637?origin=JSTOR-pdf"
+				}
+			],
+			"slides": "slides/c7and8-design.pdf"
+		},
+		{
+			"date": "2027-01-28",
+			"type": "class",
+			"title": "Discussion of Design",
+			"leaders": ["Jon Kolko", "Jon Daniel Norombaba"],
+			"readings": [
+				{
+					"authors": ["Jan Michel Aurenhammer"],
+					"title": "Strategic Design: The integration of the two fields of Strategy and Design",
+					"venue": "DRS",
+					"date": "2024",
+					"link": "https://doi.org/10.21606/drs.2024.1399"
+				},
+				{
+					"authors": ["Colin M. Gray", "Thomas Mildner", "Ritka Gairola"],
+					"title": "Getting Trapped in Amazon's \"Iliad Flow\": A Foundation for the Temporal Analysis of Dark Patterns",
+					"venue": "CHI",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3706598.3713828"
+				}
+			],
+			"slides": "slides/c7and8-design.pdf"
+		},
+		{
+			"date": "2027-02-02",
+			"type": "assignments",
+			"title": "Proposal 1 Groups",
+			"anchor": "proposal1groups"
+		},
+		{
+			"date": "2027-02-02",
+			"type": "class",
+			"title": "Overview of UIST",
+			"leaders": ["Moulayna Johnson Sidi Baba"],
+			"venues": [
+				{
+					"name": "CHI Subcommittee (Developing Novel Devices)",
+					"link": "https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/#developing_devices"
+				},
+				{
+					"name": "CHI Subcommittee (Interacting with Devices)",
+					"link": "https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/#interacting_with_devices"
+				},
+				{
+					"name": "CHI Subcommittee (Blending Interaction)",
+					"link": "https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/#blending_interaction"
+				},
+				{
+					"name": "UIST",
+					"link": "https://uist.acm.org/2026/cfp/"
+				}
+			],
+			"readings": [
+				{
+					"authors": ["Brad Myers", "Scott E. Hudson", "Randy Pausch"],
+					"title": "Past, Present, and Future of User Interface Sotware Tools",
+					"venue": "TOCHI",
+					"volume": 7,
+					"issue": 1,
+					"date": "2000",
+					"link": "https://dl.acm.org/doi/abs/10.1145/344949.344959"
+				},
+				{
+					"authors": ["Hiroshi Ishii", "Brygg Ullmer"],
+					"title": "Tangible Bits: Towards Seamless Interfaces between People, Bits and Atoms",
+					"venue": "CHI",
+					"date": "1997",
+					"link": "https://dl.acm.org/doi/10.1145/258549.258715"
+				},
+				{
+					"authors": ["Jun Rekimoto"],
+					"title": "Pick-and-drop: a Direct Manipulation Technique for Multiple Computer Envirionments",
+					"venue": "UIST",
+					"date": "1997",
+					"link": "https://dl.acm.org/doi/10.1145/263407.263505"
+				},
+				{
+					"authors": ["James Fogarty"],
+					"title": "Code and Contribution in Interactive Systems Research",
+					"venue": "#HCI.Tools Workshop at CHI",
+					"date": "2017",
+					"link": "https://homes.cs.washington.edu/~jfogarty/publications/workshop-chi2017-codeandcontribution.pdf",
+					"optional": true
+				}
+			],
+			"slides": "slides/c9and10-uist.pdf"
+		},
+		{
+			"date": "2027-02-04",
+			"type": "class",
+			"title": "Discussion of UIST (Cancelled)",
+			"leaders": ["Moulayna Johnson Sidi Baba"],
+			"readings": [
+				{
+					"authors": ["Narjes Pourjafarian", "Zhenming Yang", "Jeffrey Ian Lipton", "Benyamin Davaji", "Gregory D. Abowd"],
+					"title": "ProForm: Solder-Free Circuit Assembly Using Thermoforming",
+					"venue": "UIST",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3746059.3747628"
+				},
+				{
+					"authors": ["Liqi Cheng", "Hanze Jia", "Lingyun Yu", "Yihong Wu", "Shuainan Ye", "Dazhen Deng", "Hui Zhang", "Xiao Xie", "Yingcai Wu"],
+					"title": "VisCourt: In-Situ Guidance for Interactive Tactic Training in Mixed Reality",
+					"venue": "UIST",
+					"date": "2024",
+					"link": "https://dl.acm.org/doi/10.1145/3654777.3676466"
+				}
+			],
+			"slides": "slides/c9and10-uist.pdf"
+		},
+		{
+			"date": "2027-02-09",
+			"type": "class",
+			"title": "Overview of Privacy & Security",
+			"leaders": ["Sihat Afnan", "Karen Phan"],
+			"venues": [
+				{
+					"name": "CHI Subcommittee",
+					"link": "https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/#privacy"
+				},
+				{
+					"name": "USENIX Security",
+					"link": "https://www.usenix.org/conference/usenixsecurity26/call-for-papers"
+				},
+				{
+					"name": "SOUPS",
+					"link": "https://soups.page/index.html"
+				}
+			],
+			"readings": [
+				{
+					"authors": ["Alessandro Acquisti", "Idris Adjerid", "Rebecca Balebako", "Laura Brandimarte", "Lorrie Faith Cranor", "Saranga Komanduri", "Pedro Giovanni Leon", "Norman Sadeh", "Florian Schaub", "Manya Sleeper", "Yang Wang", "Shomir Wilson"],
+					"title": "Nudges for Privacy and Security: Understanding and Assisting Users’ Choices Online",
+					"venue": "CSUR",
+					"date": "2017",
+					"link": "https://dl.acm.org/doi/abs/10.1145/3054926"
+				},
+				{
+					"authors": ["Tara Matthews", "Kathleen O'Leary", "Anna Turner", "Manya Sleeper", "Jill Woelfer", "Martin Shelton", "Cori Mathorne", "Elizabeth F. Churchill", "Sunny Consolvo"],
+					"title": "Stories from Survivors: Privacy & Security Practices when Coping with Intimate Partner Abuse",
+					"venue": "CHI",
+					"date": "2017",
+					"link": "https://dl.acm.org/doi/10.1145/3025453.3025875"
+				}
+			],
+			"slides": "slides/c11and12-privacy.pdf"
+		},
+		{
+			"date": "2027-02-11",
+			"type": "assignments",
+			"title": "Proposal 1 Draft",
+			"anchor": "proposal1draft",
+			"link": "https://canvas.eee.uci.edu/courses/69569/assignments/1511076"
+		},
+		{
+			"date": "2027-02-11",
+			"type": "class",
+			"title": "Discussion of Privacy & Security",
+			"leaders": ["Sihat Afnan", "Karen Phan"],
+			"readings": [
+				{
+					"authors": ["Jingzhou Ye", "Yao Li", "Wenting Zou", "Xueqing Wang"],
+					"title": "From Awareness to Action: The Effects of Experiential Learning on Educating Users about Dark Patterns",
+					"venue": "CHI",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3706598.3713493"
+				},
+				{
+					"authors": ["Florin Martius", "luisa Jansen", "Lukas Struck", "Arthi Arumugam", "Lisa Geirhaas", "Anna-Marie Ortloff", "Matthew Smith", "Christian Tiefnau"],
+					"title": "Out of Sight, Out of Mind? Exploring Data Protection Practices for Personal Data in Usable Security & Privacy Studies",
+					"venue": "CHI",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3706598.3713654"
+				}
+			],
+			"slides": "slides/c11and12-privacy.pdf"
+		},
+		{
+			"date": "2027-02-16",
+			"type": "assignments",
+			"title": "Peer Feedback on Proposal 1",
+			"anchor": "proposal1feedback"
+		},
+		{
+			"date": "2027-02-16",
+			"type": "class",
+			"title": "Overview of Learning, Education, & Families",
+			"leaders": ["Victoria Hays", "Sarah Oide"],
+			"venues": [
+				{
+					"name": "CHI Subcommittee",
+					"link": "https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/#learning"
+				},
+				{
+					"name": "IDC",
+					"link": "https://idc.acm.org/2026/calls/full-and-short-papers/"
+				},
+				{
+					"name": "Learning at Scale",
+					"link": "https://learningatscale.hosting.acm.org/las2026/call-for-papers/"
+				}
+			],
+			"readings": [
+				{
+					"authors": ["Allison Druin"],
+					"title": "Cooperative Inquiry: Developing New Technologies for Children and with Children",
+					"venue": "CHI",
+					"date": "1999",
+					"link": "https://dl.acm.org/doi/abs/10.1145/302979.303166"
+				},
+				{
+					"authors": ["Saba Kawas", "Ye Yuan", "Akeiylah DeWitt", "Qiao Jin", "Susanne Kirchner", "Abagail Bilger", "Ethan Grantham", "Julie A. Kientz", "Andrea Tartaro", "Svetlana Yarosh"],
+					"title": "Another Decade of IDC Research: Examining and Reflecting on Values and Ethics",
+					"venue": "IDC",
+					"date": "2020",
+					"link": "https://dl.acm.org/doi/abs/10.1145/3392063.3394436"
+				},
+				{
+					"authors": ["Philip J. Guo", "Juho Kim", "Rob Rubin"],
+					"title": "How Video Production Affects Student Engagement: an Empirical Study of MOOC Videos",
+					"date": "2014",
+					"link": "https://dl.acm.org/doi/abs/10.1145/2556325.2566239",
+					"optional": true
+				},
+				{
+					"authors": ["Elliot Soloway", "Mark Guzdial", "Kenneth E. Hay"],
+					"title": "Learner-Centered Design: The Challenge for HCI in the 21st Century",
+					"venue": "Interactions",
+					"volume": 1,
+					"issue": 2,
+					"date": "1994",
+					"link": "https://dl.acm.org/doi/10.1145/174809.174813",
+					"optional": true
+				}
+			],
+			"slides": "slides/c13and14-learning_education.pdf"
+		},
+		{
+			"date": "2027-02-18",
+			"type": "class",
+			"title": "Discussion of Learning, Education, & Families",
+			"leaders": ["Victoria Hays", "Sarah Oide"],
+			"readings": [
+				{
+					"authors": ["Tiffany D. Do", "Usama Bin Shafqat", "Elsie Ling", "Nikhil Sarda"],
+					"title": "PAIGE: Examining Learning Outcomes and Experiences with Personalized AI-Generated Educational Podcasts",
+					"venue": "CHI",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3706598.3713460"
+				},
+				{
+					"authors": ["Valentina Andries", "Cara Wilson", "Harvey Everson", "Caroline McKinley", "Chris Elsden"],
+					"title": "The Secret Lives of Children’s Money: Exploring Children’s Financial Interactions in Transitions from Cash to Digital Monies",
+					"venue": "IDC",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3713043.3728852"
+				}
+			],
+			"slides": "slides/c13and14-learning_education.pdf"
+		},
+		{
+			"date": "2027-02-22",
+			"type": "assignments",
+			"title": "Proposal 1 Final Submission",
+			"anchor": "proposal1final",
+			"link": "https://canvas.eee.uci.edu/courses/69569/assignments/1511074"
+		},
+		{
+			"date": "2027-02-23",
+			"type": "class",
+			"title": "Subcommittee Grab Bag",
+			"leaders": ["Daniel"],
+			"notes": "Read all of the call for papers, and pick one subcommittee to read the framing readings for.",
+			"venues": [
+				{
+					"name": "IUI",
+					"link": "https://iui.acm.org/2026/call-for-papers/"
+				},
+				{
+					"name": "COMPASS",
+					"link": "https://compass.acm.org/call-for-papers/"
+				},
+				{
+					"name": "IEEE VIS",
+					"link": "https://ieeevis.org/year/2026/info/call-participation/area-model/"
+				},
+				{
+					"name": "CHI Play",
+					"link": "https://chiplay.acm.org/2026/full-papers/"
+				}
+			],
+			"readings": [
+				{
+					"title": "Guidelines for Human-AI Interaction",
+					"authors": ["Saleema Amershi", "Dan Weld", "Mihaela Vorvoreanu", "Adam Fourney", "Besmira Nushi", "Penny Collisson", "Jina Suh", "Shamsi Iqbal", "Paul N. Bennett", "Kori Inkpen", "Jaime Teevan", "Ruth Kinkin-Gil", "Eric Horvitz"],
+					"venue": "CHI",
+					"date": "2019",
+					"link": "https://dl.acm.org/doi/abs/10.1145/3290605.3300233"
+				},
+				{
+					"title": "Principles of Mixed-Initiative User Interfaces",
+					"authors": ["Eric Horvitz"],
+					"venue": "CHI",
+					"date": "1999",
+					"link": "https://dl.acm.org/doi/abs/10.1145/302979.303030"
+				},
+				{
+					"title": "The Case for Technology in Developing Regions",
+					"authors": ["Eric Brewer", "Michael Dremmer", "Bowei Du", "Melissa Ho", "Matthew Kam", "Sergiu Nedevschi", "Joyojeet Pal", "Rabin Patra", "Sonesh Surana", "Kevin Fall"],
+					"venue": "IEEE Computer",
+					"date": "2005",
+					"link": "https://ieeexplore.ieee.org/abstract/document/1439449"
+				},
+				{
+					"title": "The Ins and Outs of HCI for Development",
+					"authors": ["Nicola Dell", "Neha Kumar"],
+					"venue": "CHI",
+					"date": "2016",
+					"link": "https://dl.acm.org/doi/abs/10.1145/2858036.2858081?casa_token"
+				},
+				{
+					"title": "The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations",
+					"authors": ["Ben Schneiderman"],
+					"venue": "IEEE Symposium on Visual Languages",
+					"date": "1996",
+					"link": "https://ieeexplore.ieee.org/document/545307"
+				},
+				{
+					"title": "A Tour Through the Visualization Zoo",
+					"authors": ["Jeffrey Heer", "Michael Bostock", "Vadim Ogievetsky"],
+					"venue": "Communications of the ACM",
+					"date": "2010",
+					"link": "https://dl.acm.org/doi/10.1145/1794514.1805128"
+				},
+				{
+					"title": "Paradigms of Games Research in HCI: A Review of 10 Years of Research at CHI",
+					"authors": ["Marcus Carter", "John Downs", "Bjorn Nansen", "Mitchell Harrop", "Martin Gibbs"],
+					"venue": "CHI Play",
+					"date": "2014",
+					"link": "https://dl.acm.org/doi/abs/10.1145/2658537.2658708"
+				},
+				{
+					"title": "Streaming on Twitch: Fostering Participatory Communities of Play within Live Mixed Media",
+					"authors": ["William A. Hamilton", "Oliver Garretson", "Andruid Kerne"],
+					"venue": "CHI",
+					"date": "2014",
+					"link": "https://dl.acm.org/doi/abs/10.1145/2556288.2557048"
+				}
+			],
+			"slides": "slides/c15-subcommittees.pdf"
+		},
+		{
+			"date": "2027-02-25",
+			"type": "assignments",
+			"title": "Proposal 2 Groups",
+			"anchor": "proposal2groups"
+		},
+		{
+			"date": "2027-02-25",
+			"type": "class",
+			"title": "My First CHI Paper",
+			"notes": "Pick two papers to read.",
+			"leaders": ["Emani Hicks", "Syed Fatiul Huq", "Seungmin Jeong", "Aparajita Marathe", "Ziqi Yang"],
+			"readings": [
+				{
+					"authors": ["Emani Hicks", "Luc Rieffel", "Ariya Gowda", "Aehong Min", "Gillian R. Hayes"],
+					"title": "Collaboration and Assistive Technology: Facilitating Joint Awareness for Noise Sensitivity",
+					"venue": "CHI",
+					"date": "2026"
+				},
+				{
+					"authors": ["Syed Fatiul Huq", "Ziyao He", "Yirui He", "Sam Malek"],
+					"title": "Bridging the Gap between Automated Intervention and Actual User Experience: A Mixed-Methods Study on Mobile Accessibility Issues for Screen Reader Users",
+					"venue": "CHI",
+					"date": "2026"
+				},
+				{
+					"authors": ["Seungmin Jeong", "Jamie Lee", "Myeong Lee", "Yunan Chen"],
+					"title": "Care Workers’ Risk Work: How Nannies Manage Invisible Threats in Employers’ Homes",
+					"venue": "CHI",
+					"date": "2026"
+				},
+				{
+					"authors": ["Aparajita S. Marathe", "Quan Zhou", "Achi Mishra", "Anne Marie Piper"],
+					"title": "Rhetoric vs Responsibility: How Tech Companies Shape AI for Accessibility",
+					"venue": "CHI",
+					"date": "2026"
+				},
+				{
+					"authors": ["Ziqi Yang", "Daniel A. Epstein", "Yunan Chen"],
+					"title": "Sharing Women’s Health Experiences Influenced by Genetic Factors: Practices, Challenges, and Opportunities",
+					"venue": "CHI",
+					"date": "2026"
+				}
+			]
+		},
+		{
+			"date": "2027-03-02",
+			"type": "class",
+			"title": "Overview of Accessibility & Aging",
+			"leaders": ["Yiqi Xiao", "Anne Marie Piper (Guest Host)"],
+			"venues": [
+				{
+					"name": "CHI Subcommittee",
+					"link": "https://chi2026.acm.org/authors/papers/selecting-a-subcommittee/#accessibility_and_aging"
+				},
+				{
+					"name": "ASSETS",
+					"link": "https://assets25.sigaccess.org/call_for_papers.html"
+				}
+			],
+			"readings": [
+				{
+					"authors": ["Kelly Mack", "Emma McDonnell", "Dhruv Jain", "Lucy Lu Wang", "Jon E. Froehlich", "Leah Findlater"],
+					"title": "What Do We Mean by “Accessibility Research”?: A Literature Survey of Accessibility Papers in CHI and ASSETS from 1994 to 2019",
+					"venue": "CHI",
+					"date": "2021",
+					"link": "https://dl.acm.org/doi/abs/10.1145/3411764.3445412"
+				},
+				{
+					"authors": ["Jennifer Mankoff", "Gillian R. Hayes", "Devva Kasnitz"],
+					"title": "Disability Studies as a Source of Critical Inquiry for the Field of Assistive Technology",
+					"venue": "ASSETS",
+					"date": "2010",
+					"link": "https://dl.acm.org/doi/abs/10.1145/1878803.1878807"
+				},
+				{
+					"authors": ["Jacob O. Wobbrock", "Shaun K. Kane", "Krzysztof Z. Gajos", "Susumu Harada", "Jon Froehlich"],
+					"title": "Ability-Based Design: Concept, Principles, and Examples",
+					"venue": "TACCESS",
+					"volume": 3,
+					"issue": 3,
+					"date": "2011",
+					"link": "https://dl.acm.org/doi/abs/10.1145/1952383.1952384"
+				},
+				{
+					"authors": ["Shaun K. Kane", "Jeffrey P. Bigham", "Jacob O. Wobbrock"],
+					"title": "Slide Rule: Making Mobile Touch Screens Accessible to Blind People Using Multi-Touch Interaction Techniques",
+					"venue": "ASSETS",
+					"date": "2008",
+					"link": "https://dl.acm.org/doi/abs/10.1145/1414471.1414487",
+					"optional": true
+				},
+				{
+					"authors": ["Cynthia L. Bennett", "Erin Brady", "Stacy M. Branham"],
+					"title": "Interdependence as a Frame for Assistive Technology Research and Design",
+					"date": "2018",
+					"venue": "ASSETS",
+					"link": "https://dl.acm.org/doi/abs/10.1145/3234695.3236348",
+					"optional": true
+				}
+			],
+			"slides": "slides/c17and18-accessibility.pdf"
+		},
+		{
+			"date": "2027-03-04",
+			"type": "assignments",
+			"title": "Proposal 2 Draft",
+			"anchor": "proposal2draft",
+			"link": "https://canvas.eee.uci.edu/courses/79168/assignments/1786122"
+		},
+		{
+			"date": "2027-03-04",
+			"type": "class",
+			"title": "Discussion of Accessibility & Aging",
+			"leaders": ["Yiqi Xiao", "Stacy Branham (Guest Host)"],
+			"readings": [
+				{
+					"authors": ["Dasom Choi", "SoHyun Park", "Kyungah Lee", "Hwajung Hong", "Young-Ho Kim"],
+					"title": "AACessTalk: Fostering Communication between Minimally Verbal Autistic Children and Parents with Contextual Guidance and Card Recommendation",
+					"venue": "CHI",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3706598.3713792"
+				},
+				{
+					"authors": ["Peya Mowar", "Yi-Hao Peng", "Jason Wu", "Aaron Steinfeld", "Jeffrey P. Bigham"],
+					"title": "CodeA11y: Making AI Coding Assistants Useful for Accessible Web Development",
+					"venue": "CHI",
+					"date": "2025",
+					"link": "https://dl.acm.org/doi/10.1145/3706598.3713335"
+				}
+			],
+			"slides": "slides/c17and18-accessibility.pdf"
+		},
+		{
+			"date": "2027-03-09",
+			"type": "class",
+			"title": "Critical HCI",
+			"leaders": ["Paul Dourish"],
+			"readings": [
+				{
+					"authors": ["Paul Dourish"],
+					"title": "What We Talk About when We Talk About Context",
+					"venue": "PUC",
+					"date": "2004",
+					"link": "https://link.springer.com/article/10.1007/s00779-003-0253-8"
+				},
+				{
+					"authors": ["Paul Dourish"],
+					"title": "Responsibilities and Implications: Further Thoughts on Ethnography and Design",
+					"venue": "DUX",
+					"date": "2007",
+					"link": "https://dl.acm.org/doi/abs/10.1145/1389908.1389941"
+				}
+			]
+		},
+		{
+			"date": "2027-03-11",
+			"type": "assignments",
+			"title": "Peer Feedback on Proposal 2",
+			"anchor": "proposal2feedback"
+		},
+		{
+			"date": "2027-03-11",
+			"type": "class",
+			"title": "CSCW versus CHI",
+			"leaders": ["Madhu Reddy"],
+			"readings": [
+				{
+					"title": "Why CSCW Applications Fail: Problems in the Design and Evaluation of Organizational Interfaces",
+					"authors": ["Jonathan Grudin"],
+					"venue": "CSCW",
+					"date": "1988",
+					"link": "https://dl.acm.org/doi/10.1145/62266.62273"
+				},
+				{
+					"title": "Distance Matters",
+					"authors": ["Gary M. Olson", "Judith S. Olson"],
+					"venue": "Human-Computer Interaction",
+					"volume": 15,
+					"issue": "2-3",
+					"date": "2000",
+					"link": "https://www.tandfonline.com/doi/abs/10.1207/S15327051HCI1523_4"
+				},
+				{
+					"title": "The Intellectual Challenge of CSCW: The Gap Between SocialRequirements and Technical Feasibility",
+					"authors": ["Mark Ackerman"],
+					"venue": "Human-Computer Interaction",
+					"volume": 15,
+					"issue": "2-3",
+					"date": "2000",
+					"link": "https://www.tandfonline.com/doi/epdf/10.1207/S15327051HCI1523_5"
+				}
+			]
+		},
+		{
+			"date": "2027-03-18",
+			"type": "assignments",
+			"title": "Proposal 2 Final Submission",
+			"anchor": "proposal2final",
+			"link": "https://canvas.eee.uci.edu/courses/69569/assignments/1511075"
+		}
+	]
+}
